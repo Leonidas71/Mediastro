@@ -1,2 +1,2 @@
 # Mediastro
-Mediastro Medi Organizer
+Mediastro Media Organizer
